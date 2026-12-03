@@ -11,9 +11,6 @@ print("I'm thinking of a number between 1 and 10.")
 # Keep asking until the user guesses correctly
 while guess != secret_number:
   guess = int(input("Take a guess: "))
-  except ValueError:
-      print("Please enter a valid number.")
-      continue
   if guess < 1 or guess > 10:
      print("Out of range! Please pick a number between 1 and 10.")
      continue
