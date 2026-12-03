@@ -1,3 +1,5 @@
+#Filip Rotim,
+
 import random
 
 # Pick a random number between 1 and 10
